@@ -5,7 +5,7 @@
 A principal-level architectural study guide, two exam-day trap tables, a **printable 1-page PDF cheat sheet** (`snowflake_ads_b01_cheat_sheet.pdf`), and three verified scenario questions mapped to the **Snowflake SnowPro Specialty: AI Governance & Security (ADS-B01)** domains.
 
 - **Take the Free 10-Question Browser Diagnostic (No Login):** [Start ADS-B01 Readiness Check](https://exams.nordiccyberpress.workers.dev/snowflake-ads-b01-2027.html#quiz-root)
-- **Full 360-Question Practice Suite (2×70Q Mocks + 4 Drills):** *(Udemy instructor link added upon launch)*
+- **Full 360-Question Practice Suite (2×70Q Mocks + 4 Drills):** [Practice Exams: SnowPro AI Governance and Security ADS-B01 on Udemy](https://www.udemy.com/course/practice-exams-snowpro-ai-governance-and-security-ads-b01/?referralCode=A07A3E7A733EF733AC39) *(or open via the free diagnostic hub above to auto-apply any active direct instructor discount)*
 - **Printable 1-Page Engineering Reference:** [Download `snowflake_ads_b01_cheat_sheet.pdf`](./snowflake_ads_b01_cheat_sheet.pdf)
 
 [![SnowPro ADS-B01 1-Page Cheat Sheet Preview](./snowflake_ads_b01_cheat_sheet_preview.png)](./snowflake_ads_b01_cheat_sheet.pdf)
